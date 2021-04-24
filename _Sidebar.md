@@ -1,8 +1,7 @@
 [[Home]]
 
-* [개요]()
+* [스타일]()
   * [color]()
   * [코스 리스트]()
-* [[URL]]
-  * [[Assertion testing]]
-  * [[Async hooks]]
+* [[기타]]
+  * [[명언]]
